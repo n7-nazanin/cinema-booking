@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="filmGradient" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#e8c474;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a876;stop-opacity:1" />
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Film Reel Outer Circle -->
+  <circle cx="100" cy="100" r="70" fill="none" stroke="url(#filmGradient)" stroke-width="3" filter="url(#glow)">
+    <animateTransform
+      attributeName="transform"
+      attributeType="XML"
+      type="rotate"
+      from="0 100 100"
+      to="360 100 100"
+      dur="20s"
+      repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Film Reel Holes -->
+  <g fill="url(#filmGradient)" filter="url(#glow)">
+    <circle cx="100" cy="30" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+    <circle cx="160" cy="65" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+    <circle cx="170" cy="100" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+    <circle cx="160" cy="135" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+    <circle cx="100" cy="170" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+    <circle cx="40" cy="135" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="100" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+    <circle cx="40" cy="65" r="8">
+      <animateTransform
+        attributeName="transform"
+        attributeType="XML"
+        type="rotate"
+        from="0 100 100"
+        to="360 100 100"
+        dur="20s"
+        repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Center Hub -->
+  <circle cx="100" cy="100" r="20" fill="#1a0609" stroke="url(#filmGradient)" stroke-width="2"/>
+  
+  <!-- Film Strip Accent -->
+  <g fill="none" stroke="url(#filmGradient)" stroke-width="2" opacity="0.6">
+    <path d="M 85 100 Q 85 70, 100 50 T 115 100 Q 115 130, 100 150 T 85 100">
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

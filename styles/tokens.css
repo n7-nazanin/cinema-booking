@@ -1,0 +1,107 @@
+/* Professional Cinema Design System - World-Class Tokens */
+:root {
+  /* ========== Color Palette ========== */
+  /* Backgrounds */
+  --color-background-body: #f5ead7;  /* warm ivory */
+  --color-background-card: #ffffff;
+  --color-background-surface: #1a0609;
+  --color-background-muted: #ede4d0;
+  --color-background-overlay: rgba(26, 6, 9, 0.92);
+  
+  /* Text */
+  --color-text-primary: #1a1215;
+  --color-text-secondary: #6b5a57;
+  --color-text-tertiary: #9d8b87;
+  --color-text-accent: #e8c474;
+  --color-text-on-dark: #f9f4ee;
+  
+  /* Accent Colors */
+  --color-accent: #8b1f38;      /* primary crimson */
+  --color-plum: #4b1f44;        /* deep plum */
+  --color-ivory: #f5ead7;       /* warm ivory */
+  --color-accent-light: #c74961; /* Vibrant wine */
+  --color-accent-dark: #5a1327;  /* Deep burgundy */
+  --color-accent-muted: #d4a876; /* Warm gold */
+  --color-on-accent: #faf8f3;
+  
+  /* Semantic Colors */
+  --color-success: #2d5016;
+  --color-warning: #d97706;
+  --color-error: #a3231b;
+  --color-info: #1e40af;
+  
+  /* Borders & Dividers */
+  --color-border: #e6dcc8;
+  --color-border-light: #f0e6d8;
+  --color-border-control: #b39b87;
+  --color-divider: #e0d5c0;
+  
+  /* ========== Spacing System ========== */
+  --spacing-0: 2px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-7: 32px;
+  --spacing-8: 40px;
+  --spacing-9: 48px;
+  --spacing-10: 56px;
+  
+  /* ========== Border Radius ========== */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+  
+  /* ========== Typography ========== */
+  --font-family-body: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  --font-family-heading: 'Lalezar', 'Vazirmatn', system-ui, sans-serif;
+  --font-family-mono: 'Courier New', monospace;
+  
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+  
+  /* Line Heights */
+  --line-height-tight: 1.2;
+  --line-height-snug: 1.4;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.8;
+  --line-height-loose: 2;
+  
+  /* ========== Shadows ========== */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+  --shadow-cinema: 0 14px 26px -10px rgba(70, 20, 20, 0.6);
+  --shadow-elevated: 0 16px 32px -12px rgba(26, 6, 9, 0.35);
+  
+  /* ========== Transitions & Easing ========== */
+  --ease-entrance: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-exit: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+  --duration-slower: 500ms;
+  
+  /* ========== Backdrops ========== */
+  --backdrop-sm: 4px;
+  --backdrop-md: 8px;
+  --backdrop-lg: 12px;
+}
